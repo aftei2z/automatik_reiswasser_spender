@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "author": "Anonymous maker",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": -153, "left": -29.4, "attrs": {} },
+    {
+      "type": "wokwi-hx711",
+      "id": "cell1",
+      "top": 98.6,
+      "left": 252.2,
+      "attrs": { "type": "5kg" }
+    },
+    { "type": "wokwi-relay-module", "id": "relay1", "top": 153.8, "left": -38.4, "attrs": {} }
+  ],
+  "connections": [
+    [ "uno:GND.3", "cell1:GND", "black", [ "h23.2", "v86.6" ] ],
+    [ "uno:3.3V", "cell1:VCC", "red", [ "h42.6", "v115.1" ] ],
+    [ "cell1:SCK", "uno:A3", "orange", [ "h0" ] ],
+    [ "cell1:DT", "uno:A2", "blue", [ "h0" ] ],
+    [ "relay1:GND", "uno:GND.3", "black", [ "h0" ] ],
+    [ "relay1:VCC", "uno:5V", "red", [ "h0" ] ],
+    [ "relay1:IN", "uno:A0", "green", [ "h0" ] ]
+  ],
+  "dependencies": {}
+}
